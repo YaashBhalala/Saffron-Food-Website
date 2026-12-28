@@ -1,0 +1,135 @@
+/* CookBestSection.css (CSS file) */
+
+/* Container for the about section */
+.about {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 20px;
+  background-color: white;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  overflow-x: hidden;
+  opacity: 0;
+  transform: translateY(-30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+/* When the about section is in view */
+.about__in-view {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* About section content container */
+.about__container {
+  display: flex;
+  width: 100%;
+  justify-content: center;
+  gap: 70px; /* Reduced gap between image and text */
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/* Image styling (left side) */
+.about__img {
+  flex: 0 0 35%;
+  max-width: 35%;
+  padding: 10px; /*Reduced padding*/
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  border: none;
+  border-radius: 20px; /* Increased border radius for more rounded edges */
+  overflow: hidden;
+}
+
+.about__img img {
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  transition: transform 0.4s ease;
+  border-radius: 20px;/* Increased border radius for more rounded edges */
+  display: block;
+  width: 100%;
+}
+
+.about__img img:hover {
+  transform: scale(1.05);
+}
+
+/* Text container (right side) */
+.about__data {
+  flex: 1;
+  max-width: 50%;
+  padding: 20px;
+  text-align: left;
+}
+
+/* Home Title */
+.home-title {
+  font-size: 1.5rem; /* Increased the font size for better visibility */
+  color: #0A9797;
+  margin-bottom: 20px; /* Slightly increased the margin for more spacing */
+  font-weight: 600;
+  line-height: 1.4; /* Added line-height to improve text readability */
+}
+
+/* Section Title */
+.section-title {
+  font-size: 2rem; /* Slightly increased the font size for prominence */
+  color: #333;
+  margin-bottom: 30px; /* Increased the margin for better separation */
+  line-height: 1.4; /* Slightly improved the line-height for better text spacing */
+  font-weight: 700;
+}
+
+/* About Description */
+.about__description {
+  font-size: 1.1rem; /* Slightly reduced font size for better readability */
+  color: #555;
+  line-height: 1.8; /* Increased line-height for better text spacing and readability */
+  margin-bottom: 40px; /* Increased margin for more space below the description */
+}
+
+.button {
+  background-color: tomato;
+  color: white;
+  padding: 15px 35px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1em;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.button:hover {
+  background-color: #0A9797;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .about {
+    flex-direction: column;
+    text-align: center;
+    padding: 60px 20px;
+  }
+
+  .about__container {
+    gap: 30px;
+  }
+
+  .about__img,
+  .about__data {
+    max-width: 100%;
+    flex: 1;
+  }
+
+  .about__data {
+    text-align: center;
+  }
+
+  .about__img img {
+    max-width: 80%;
+  }
+}

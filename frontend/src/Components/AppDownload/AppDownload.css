@@ -1,0 +1,120 @@
+/* AppDownload Section */
+.app__container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--mb-6); /* Space between the mobile app image and text + download buttons */
+    margin-top: var(--mb-6);
+  }
+  
+  .app__data {
+    text-align: left; /* Align text to the left for larger screens */
+    max-width: 400px;
+  }
+  
+  .section-title {
+    font-size: 1.5rem; /* Increased the font size for better visibility */
+  color: #0A9797;
+  margin-bottom: 20px; /* Slightly increased the margin for more spacing */
+  font-weight: 600;
+  line-height: 1.4; /* Added line-height to improve text readability */
+}
+.section-subtitle{
+    font-size: 2rem; /* Slightly increased the font size for prominence */
+    color: #333;
+    margin-bottom: 30px; /* Increased the margin for better separation */
+    line-height: 1.4; /* Slightly improved the line-height for better text spacing */
+    font-weight: 700;
+  } 
+  .app__description {
+    font-size: 1.1rem; /* Slightly reduced font size for better readability */
+    color: #555;
+    line-height: 1.8; /* Increased line-height for better text spacing and readability */
+    margin-bottom: 40px; /* Increased margin for more space below the description */
+  }
+  
+  .app__img-container {
+    display: flex;
+    justify-content: flex-start;
+    width: 100%;
+  }
+  
+  .app__img {
+    width: 300px; /* Increased image size */
+    height: auto;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+  }
+  
+  .app__stores {
+    margin-top: var(--mb-4);
+    display: flex;
+    gap: 15px;
+    justify-content: flex-start; /* Align buttons to the left */
+  }
+  
+  .app__store {
+    width: 120px;
+    height: auto;
+    transition: transform 0.3s ease;
+  }
+  
+  .app__store:hover {
+    transform: scale(1.05);
+  }
+  
+  /* Add space between the images and text (optional) */
+  .app__container img:first-child {
+    margin-right: var(--mb-5); /* Add a gap between the mobile image and the text */
+  }
+  
+  /* Responsive Design for Mobile */
+  @media (max-width: 768px) {
+    .app__container {
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+  
+    .app__data {
+      max-width: 100%;
+      text-align: center; /* Center text for mobile */
+      margin-bottom: var(--mb-4); /* Space between text and stores */
+    }
+  
+    .app__stores {
+      justify-content: center;
+      margin-top: var(--mb-3);
+      gap: 20px; /* Larger gap between store buttons on mobile */
+    }
+  
+    .app__img-container {
+      justify-content: center;
+      margin-bottom: var(--mb-4);
+    }
+  
+    .app__img {
+      width: 250px; /* Slightly smaller image on mobile */
+    }
+  }
+  
+  /* Larger Screens (Tablet & Desktop) */
+  @media (min-width: 768px) {
+    .app__container {
+      flex-direction: row;
+      align-items: center;
+    }
+  
+    .app__data {
+      text-align: left; /* Left-align text on larger screens */
+    }
+  
+    .app__stores {
+      justify-content: flex-start;
+    }
+  
+    .app__img {
+      width: 350px; /* Larger image size on tablet and desktop */
+    }
+  }
+  

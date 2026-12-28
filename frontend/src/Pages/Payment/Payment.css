@@ -1,0 +1,484 @@
+/* General Container Styles */
+.checkout-container {
+    display: flex;
+    justify-content: space-between;
+    width: 80%;
+    max-width: 1200px;
+    margin: 20px auto;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    padding: 20px;
+    box-sizing: border-box;
+    border-radius: 8px;
+}
+
+.left-section {
+    width: 65%;
+}
+
+.right-section {
+    width: 30%;
+    border-left: 1px solid #eee;
+    padding-left: 20px;
+}
+
+.section-heading {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 5px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Address Section Styles */
+.address-section {
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    padding: 15px;
+    border-radius: 4px;
+    background-color: #f9f9f9;
+}
+
+.address-details {
+    font-size: 14px;
+    line-height: 1.5;
+    color: #333;
+}
+
+.error-message {
+    color: red;
+    font-size: 14px;
+}
+
+/* Payment Options Section Styles */
+.payment-options-section {
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    padding: 15px;
+    border-radius: 4px;
+    background-color: #f9f9f9;
+}
+
+.payment-options {
+   flex-direction: column;
+}
+
+.payment-option {
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.payment-option input[type="radio"] {
+    margin-right: 10px;
+    margin-top: 5px;
+}
+
+.payment-option label {
+    font-size: 14px;
+    line-height: 1.5;
+    cursor: pointer;
+}
+
+/* Payment Details - Common Styles */
+.payment-details {
+    margin-top: 10px;
+    padding: 15px;
+    border: 1px solid #eee;
+    background-color: #f9f9f9;
+    border-radius: 4px;
+}
+
+.payment-input {
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.secure-cards {
+    font-size: 12px;
+    color: #666;
+    margin-top: 10px;
+}
+
+/* UPI Payment Styles */
+.upi-payment {
+    align-items: center;
+    gap: 10px; /* Space between the text box and the button */
+}
+
+.payment-details .payment-input {
+    align-items: center;
+    max-width: 250px;
+    width: auto;
+}
+
+.upi-pay-button {
+    background-color: #0a9797;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-left: 10px;
+    width: auto; /* Allow the button to adjust to its content */
+}
+
+/* Card Payment Styles */
+.card-details {
+    margin-top: 10px;
+}
+.card-input,
+.cvv-input,
+.expiry-select {
+    padding: 8px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.expiry-cvv {
+    display: flex ;
+    margin-bottom: 10px;
+    gap: 10px;
+}
+
+.expiry-select {
+    width: 20%;
+}
+
+.cvv-input {
+    width: 20%;
+}
+
+.card-pay-button {
+    background-color: #0a9797;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 2px;
+}
+
+/* Cash on Delivery (COD) Styles */
+.cod-payment {
+    margin-top: 20px;
+}
+
+.generated-number {
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+}
+
+.verification-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.verification-section .generated-number {
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+}
+
+.refresh-button {
+    background-color: #e44d26;
+    color: white;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.cod-pay-button {
+    background-color: #0a9797;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 10px;
+}
+/* Right Section Styles */
+.right-section {
+    width: 30%; /* Ensures this section takes up 30% of the container */
+    background-color: #f9f9f9; /* Light background for better contrast */
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Adds depth */
+    margin-left: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+/* Price Details Section Heading */
+.right-section h2 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 15px;
+    color: #333; /* Dark text for the heading */
+}
+
+/* Price Details Subsections */
+.cart-total-details {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-size: 14px;
+    color: #555; /* Dark gray color for text */
+}
+
+/* Bold for Total Amount */
+.cart-total-details b {
+    font-weight: bold;
+    font-size: 16px;
+    color: #000; /* Black color for total and other important sections */
+}
+
+/* Separator between the rows */
+hr {
+    margin: 10px 0;
+    border: 0;
+    border-top: 1px solid #ddd; /* Light gray line for separation */
+}
+
+/* Price Details Subtotal and Delivery Fee Styles */
+.cart-total-details p {
+    font-size: 14px;
+    color: #333; /* Dark text for normal prices */
+}
+
+/* Total Price Section (Make it stand out) */
+.cart-total-details:last-child {
+    font-size: 16px;
+    font-weight: bold;
+    color: #0a9797; /* Teal color for Total amount */
+}
+
+/* Price Details Container */
+.right-section .price-details {
+    padding: 15px;
+    border: 1px solid #eee;
+    border-radius: 8px;
+}
+
+/* Optional: Hover effect for total price */
+.cart-total-details:last-child:hover {
+    background-color: #f1f1f1; /* Light hover effect to highlight the total */
+    cursor: pointer;
+}
+
+/* Flipkart Axis Styles (If it applies to your right section) */
+.flipkart-axis {
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #333;
+}
+
+.axis-logo {
+    height: 20px;
+    margin-right: 10px;
+}
+
+.arrow {
+    margin-left: 5px;
+}
+
+/* Secure Payments Styles */
+.secure-payments {
+    display: flex;
+    align-items: center;
+    margin-top: 15px;
+    font-size: 12px;
+    color: #666;
+}
+
+.secure-icon {
+    height: 20px;
+    margin-right: 10px;
+}
+
+.not-applicable {
+    color: blue;
+    font-size: 12px;
+}
+
+/* Timer Styles */
+.timer-container {
+    text-align: center;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    font-size: 16px;
+    color: #333;
+    background-color: #f0f0f0;
+    padding: 8px;
+    border-radius: 4px;
+}
+
+.timer {
+    font-weight: bold;
+    color: #e44d26;
+}
+
+/* Price Summary & Payment Breakdown */
+.price-details {
+    border-bottom: 1px solid #eee;
+    padding-bottom: 20px;
+}
+
+.price-item {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.amount-payable {
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.free {
+    color: green;
+}
+
+.flipkart-axis {
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+    font-size: 14px;
+    color: #333;
+}
+
+.axis-logo {
+    height: 20px;
+    margin-right: 10px;
+}
+
+.arrow {
+    margin-left: 5px;
+}
+
+/* Responsive Design for Smaller Screens */
+@media (max-width: 768px) {
+    .checkout-container {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .left-section,
+    .right-section {
+        width: 100%;
+    }
+
+    .payment-options-section {
+        padding: 10px;
+    }
+
+    .price-details h2 {
+        font-size: 16px;
+    }
+
+    .pay-button {
+        width: 100%;
+    }
+
+    .right-section {
+        padding-left: 0;
+        padding-top: 10px;
+    }
+}
+/* Timeout Popup Styles */
+.timeout-popup {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5); /* Dark semi-transparent background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 9999; /* Ensure the popup appears above all other elements */
+}
+
+.popup-content {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+    width: 300px;
+    box-sizing: border-box;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Soft shadow around the popup */
+}
+
+.popup-content h2 {
+    font-size: 1.5em;
+    margin-bottom: 10px;
+    color: #e44d26; /* A bright color for attention */
+}
+
+.popup-content p {
+    font-size: 1em;
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.popup-content button {
+    background-color: #0a9797; /* Matching color with the rest of your buttons */
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 1em;
+}
+
+.popup-content button:hover {
+    background-color: #0b8c8c; /* Slightly darker shade for hover effect */
+}
+
+.popup-content button:focus {
+    outline: none;
+}
+
+
+/* Responsive Design for Smaller Screens */
+@media (max-width: 768px) {
+    .checkout-container {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .left-section,
+    .right-section {
+        width: 100%;
+    }
+
+    .payment-options-section {
+        padding: 10px;
+    }
+
+    .price-details h2 {
+        font-size: 16px;
+    }
+
+    .pay-button {
+        width: 100%;
+    }
+}

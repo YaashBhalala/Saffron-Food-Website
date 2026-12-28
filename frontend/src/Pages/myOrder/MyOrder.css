@@ -1,0 +1,257 @@
+@import "tailwindcss";
+.my-orders {
+    margin: 50px 0 px;
+}
+.my-orders .container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 30px;
+}
+.my-orders-order {
+    display: grid;
+    grid-template-columns: 0.5fr 2fr 1fr 1fr 1fr 1fr 1fr;
+    align-items: center;
+    gap: 30px;
+    font-size: 14px;
+    padding: 10px 20px;
+    color: black;
+    border: 1px solid #0A9797;
+}
+.my-orders-order img {
+    width: 50px;
+}
+.my-orders-order p span {
+    color: #0A9797;
+}
+.my-orders-order p b {
+    font-weight: 500;
+    color: black;
+}
+
+/* Ensuring both buttons take the full width of their respective columns */
+.my-orders-order button {
+    width: 100%;  /* Make the button take up the full width */
+    border: none;
+    padding: 12px 0px;
+    border-radius: 4px;
+    background-color: #0A9797;
+    cursor: pointer;
+    color: white;
+    font-size: 16px;
+}
+
+/* Cancel Order button style (updated) */
+.cancel-container button {
+    width: 100%;  /* Make the button take up the full width */
+    padding: 12px 0px;
+    border-radius: 4px;
+    background-color: #f44336;  /* Red background */
+    color: white;               /* White text */
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;  /* Smooth hover transition */
+}
+
+.cancel-container button:hover {
+    background-color: #d32f2f;  /* Darker red on hover */
+}
+
+/* Modal Styles */
+.cancel-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+.modal-content {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    width: 300px;
+    text-align: center;
+    animation: zoomIn 0.3s ease-in-out;
+}
+
+.modal-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+/* No button style */
+.no-button {
+    background-color: #f44336;  /* Red background */
+    color: white;               /* White text */
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 5px;         /* Optional: rounded corners */
+}
+.yes-button{
+    padding: 10px 20px;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    border-radius: 5px; 
+}
+.no-button:hover {
+    background-color: #d32f2f;  /* Darker red on hover */
+}
+
+/* Timer Styles */
+.cancel-container {
+    display: flex;
+    align-items: center;
+}
+
+.timer {
+    font-size: 16px;
+    margin-left: 10px;
+    color: #ff0000;
+    font-weight: bold;
+}
+/* ... other styles ... */
+
+.rating-modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.rating-content {
+    background-color: white;
+    padding: 30px; /* Increased padding */
+    border-radius: 12px; /* Slightly larger border radius */
+    text-align: center;
+    width: 80%; /* Increased width */
+    max-width: 500px; /* Set a maximum width */
+    margin: 20px auto; /* Add margin for spacing */
+}
+
+/* ... other styles ... */
+
+.star-rating {
+    font-size: 30px;
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.star {
+    cursor: pointer;
+    color: #ccc;
+    transition: color 0.3s ease;
+    margin: 0 5px;
+}
+
+.review-text {
+    width: 90%;
+    margin: 10px auto 20px;
+    padding: 15px; /* Increased padding */
+    border: 1px solid #ccc;
+    border-radius: 8px; /* Slightly rounded corners */
+    resize: vertical;
+    display: block;
+    font-size: 16px; /* Increased font size */
+    min-height: 100px; /* Set a minimum height */
+    transition: border-color 0.3s ease, box-shadow 0.3s ease; /* Smooth transitions */
+}
+
+.review-text:focus {
+    outline: none;
+    border-color: #0A9797;
+    box-shadow: 0 0 5px rgba(10, 151, 151, 0.5); /* Add a subtle shadow on focus */
+}
+
+.star.filled {
+    color: #0A9797;
+}
+
+.rating-buttons button {
+    margin: 0 10px;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease; /* smooth button transition */
+}
+
+.submit-button {
+    background-color: #0A9797;
+    color: white;
+}
+
+.cancel-button {
+    background-color: #ddd;
+    color: black;
+}
+
+.submit-button:hover, .cancel-button:hover{
+    opacity: 0.8;
+}
+
+/* ... (your existing CSS) ... */
+
+.review-popup {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0.8); /* Initially scaled down */
+    background-color: rgba(0, 0, 0, 0.8);
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+    opacity: 0;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    z-index: 1000;
+}
+
+.review-popup.show {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1); /* Scale up to normal size */
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes zoomIn {
+    from {
+        transform: scale(0.8);
+    }
+    to {
+        transform: scale(1);
+    }
+}
+
+@media (max-width: 900px) {
+    .my-orders-order {
+        grid-template-columns: 1fr 2fr 1fr 1fr;
+        row-gap: 5px;
+        font-size: 12px;
+    }
+    .my-orders-order button {
+        font-size: 10px;
+    }
+}

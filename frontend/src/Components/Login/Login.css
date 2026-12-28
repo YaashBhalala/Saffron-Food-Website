@@ -1,0 +1,126 @@
+.login-popup {
+  position: absolute;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  background-color: #00000090;
+  display: grid;
+  animation: fadeIn 0.5s;
+}
+
+@keyframes fadeIn {
+  from {
+      opacity: 0;
+  }
+  to {
+      opacity: 1;
+  }
+}
+
+.login-popup-container {
+  place-self: center;
+  width: 350px; /* Set width as it was originally */
+  color: #808080;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 25px 30px;
+  border-radius: 8px;
+  font-size: 14px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Title and close button */
+.login-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: black;
+  font-weight: 600;
+}
+
+.login-title img {
+  width: 16px;
+  cursor: pointer;
+}
+
+/* Input fields */
+.login-input {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.login-input input {
+  outline: none;
+  border: 1px solid #c9c9c9;
+  padding: 10px;
+  border-radius: 4px;
+  font-size: 14px;
+  transition: box-shadow 0.2s ease-in-out;
+}
+
+.login-input input:focus {
+  box-shadow: 0 0 5px rgba(10, 151, 151, 0.7);
+}
+
+/* Forgot Password Link */
+.forgot {
+  color: #0a9797;
+  font-weight: 500;
+  cursor: pointer;
+  font-size: 13px;
+  text-align: left;
+}
+
+/* Login Button */
+.login-popup-container button {
+  border: none;
+  padding: 10px;
+  border-radius: 4px;
+  color: white;
+  background-color: #0a9797;
+  font-size: 15px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.login-popup-container button:hover {
+  background-color: #087a7a;
+}
+
+/* Register / Create Account Link */
+.login-popup p {
+  font-size: 13px;
+  text-align: center;
+  color: black;
+}
+
+.login-popup p span {
+  color: #0a9797;
+  font-weight: 500;
+  cursor: pointer;
+}
+.otp-input-container {
+  display: flex;
+  justify-content: center;
+}
+
+.otp-input {
+  width: 40px;
+  height: 40px;
+  margin: 0 5px;
+  text-align: center;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 1.2em;
+  outline: none;
+}
+
+.otp-input:focus {
+  border-color: #0a9797; /* Teal border */
+  outline: 2px solid rgba(10, 151, 151, 0.5); /* Semi-transparent teal outline */
+  box-shadow: 0 0 5px rgba(10, 151, 151, 0.3); /* Subtle teal shadow */
+  transition: border-color 0.2s ease-in-out, outline 0.2s ease-in-out, box-shadow 0.2s ease-in-out; /* Smooth transitions */
+}

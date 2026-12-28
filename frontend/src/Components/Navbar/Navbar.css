@@ -1,0 +1,192 @@
+/* General Navbar Styles */
+.navbar {
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.navbar-popup-open .navbar-menu a,
+.navbar-popup-open .navbar-Right button {
+  color: white;
+}
+
+.navbar-popup-open .navbar-search-icon img {
+  filter: brightness(0) invert(1);
+}
+
+.navbar-popup-open .navbar-search-icon .dot {
+  background-color: red;
+}
+
+.navbar .logo {
+  width: 120px;
+  transition: transform 0.3s ease;
+}
+
+.navbar .logo:hover {
+  transform: scale(1.05);
+}
+
+.navbar-menu {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+  color: #49557e;
+  font-size: 20px;
+  position: relative;
+}
+
+.navbar-Right {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.navbar button {
+  background: transparent;
+  font-size: 16px;
+  color: #49557e;
+  border: 1px solid #0A9797;
+  padding: 10px 30px;
+  border-radius: 50px;
+  cursor: pointer;
+  transition: 0.4s;
+}
+
+.navbar button:hover {
+  background-color: #0A9797;
+  color: azure;
+  transform: translateY(-2px);
+}
+
+.navbar li {
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.navbar li:hover {
+  transform: translateY(-2px);
+}
+
+.navbar-search-icon {
+  position: relative;
+  transition: transform 0.3s ease;
+}
+
+.navbar-search-icon:hover {
+  transform: scale(1.1);
+}
+
+.navbar-search-icon .dot {
+  position: absolute;
+  min-width: 10px;
+  min-height: 10px;
+  background-color: #0A9797;
+  border-radius: 5px;
+  top: -8px;
+  right: -8px;
+}
+
+.navbar-profile {
+  position: relative;
+}
+
+.nav-profile-dropdown {
+  position: absolute;
+  top: 105%;
+  display: none;
+  z-index: 10;
+  list-style: none;
+  background-color: white;
+  padding: 12px 18px;
+  border-radius: 6px;
+  border: 1px solid #0A9797;
+  flex-direction: column;
+  gap: 6px;
+  transform-origin: top;
+  transform: scaleY(0);
+  transition: transform 0.25s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.25s ease-in-out;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.nav-profile-dropdown li {
+  display: flex;
+  align-items: center;
+  margin-right: 20px;
+  gap: 10px;
+  cursor: pointer;
+  transition: color 0.25s ease;
+  padding: 6px 10px;
+  border-radius: 3px;
+  font-size: 16px;
+}
+
+.nav-profile-dropdown img {
+  width: 20px;
+  height: 20px;
+}
+
+.nav-profile-dropdown li:hover {
+  background-color: transparent;
+  color: #087a7a;
+}
+
+.navbar-profile:hover .nav-profile-dropdown {
+  display: flex;
+  transform: scaleY(1);
+}
+/* Media Queries for Responsiveness */
+@media (max-width: 1050px) {
+  /* ... your existing media query styles ... */
+}
+
+@media (max-width: 900px) {
+  /* ... your existing media query styles ... */
+}
+
+@media (max-width: 750px) {
+  .navbar-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background-color: #fff;
+    flex-direction: column;
+    align-items: stretch;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    z-index: 101;
+    transition: transform 0.3s ease;
+    transform: translateY(-100%);
+  }
+
+  .navbar-menu.active {
+    transform: translateY(0);
+  }
+
+  .navbar-toggle {
+    display: block;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 1.5em;
+    color: #333;
+    transition: transform 0.3s ease;
+  }
+
+  .navbar-toggle:hover {
+    transform: rotate(90deg);
+  }
+
+  .navbar-Right {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+  }
+}
+

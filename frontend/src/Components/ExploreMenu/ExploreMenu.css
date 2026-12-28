@@ -1,0 +1,101 @@
+/* Container styling */
+.explore-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    opacity: 0; /* Initially hidden */
+    transform: translateY(-30px); /* Positioned above initially */
+    transition: opacity 1.2s ease, transform 1.2s ease; /* Slower transition */
+  }
+  
+  /* When the explore menu comes into view */
+  .explore-menu.in-view {
+    opacity: 1;
+    transform: translateY(0); /* Smooth transition to normal position */
+  }
+  /* Section title */
+  .explore-menu h1 {
+    color: #262626;
+    font-size:xx-large;
+    animation: fadeIn 1s;
+  }
+  
+  /* Menu list styling */
+  .explore-menu-list {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    text-align: center;
+    margin: 20px 0px;
+    overflow: scroll;
+  }
+  
+  .explore-menu-list::-webkit-scrollbar {
+    display: none;
+  }
+  
+  /* Individual menu item animation */
+  .explore-menu-list-item {
+    opacity: 0; /* Initially hidden */
+    transform: translateY(-30px); /* Initially moved up */
+    transition: opacity 1.2s ease, transform 1.2s ease;
+  }
+  
+  /* When a menu item comes into view */
+  .explore-menu-list-item.in-view {
+    opacity: 1;
+    transform: translateY(0); /* Smooth transition from top to bottom */
+  }
+  
+  /* Add delay for each item to come in one after another */
+  .explore-menu-list-item:nth-child(1) {
+    transition-delay: 0.2s;
+  }
+  
+  .explore-menu-list-item:nth-child(2) {
+    transition-delay: 0.4s;
+  }
+  
+  .explore-menu-list-item:nth-child(3) {
+    transition-delay: 0.6s;
+  }
+  
+  .explore-menu-list-item:nth-child(4) {
+    transition-delay: 0.8s;
+  }
+  
+  .explore-menu-list-item:nth-child(5) {
+    transition-delay: 1s;
+  }
+  
+  /* Item styling */
+  .explore-menu-list-item img {
+    width: 7.5vw;
+    min-width: 80px;
+    border-radius: 50%;
+    transition: 0.2s;
+  }
+  
+  .explore-menu-list-item p {
+    margin: 10px;
+    color: black;
+    font-family: 400;
+    font-size: max(1.4vw, 16px);
+    cursor: pointer;
+  }
+  
+  /* Divider line */
+  .explore-menu hr {
+    margin: 10px 0px;
+    height: 2px;
+    background-color: #e2e2e2;
+    border: none;
+  }
+  
+  /* Active item styling */
+  .explore-menu-list-item .active {
+    border: 4px solid #0a9797;
+    padding: 2px;
+  }
+  

@@ -1,0 +1,98 @@
+/* Offering section */
+.offering {
+    text-align: center;
+    padding: 80px 20px;
+    background-color: white;
+}
+
+/* Section headings */
+.offering h2 {
+    font-size: 40px;
+    margin-bottom: 40px;
+    color: #333;
+    font-weight: 600;
+}
+
+.offering h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #0A9797;
+    font-weight: 500;
+}
+
+/* Services container */
+.services {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 40px;
+    opacity: 0; /* Initially hidden */
+    transform: translateY(-30px); /* Initially moved up */
+    transition: opacity 1.2s ease, transform 1.2s ease; /* Slower transition */
+}
+
+/* When the services container comes into view */
+.services__in-view {
+    opacity: 1;
+    transform: translateY(0); /* Move to its original position from top to bottom */
+}
+
+/* Individual service box */
+.service {
+    max-width: 350px;
+    padding: 30px;
+    background-color: #fff;
+    border-radius: 12px;
+    opacity: 0; /* Initially hidden */
+    transform: translateY(-30px); /* Initially moved up */
+    transition: opacity 1.2s ease, transform 1.2s ease;
+}
+
+/* When a service comes into view, it will animate */
+.service__in-view {
+    opacity: 1;
+    transform: translateY(0); /* Smooth transition to normal position from top to bottom */
+}
+
+/* Delay each service animation */
+.service:nth-child(1) {
+    transition-delay: 0.2s;
+}
+
+.service:nth-child(2) {
+    transition-delay: 0.4s;
+}
+
+.service:nth-child(3) {
+    transition-delay: 0.6s;
+}
+
+.service img {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+    margin-bottom: 20px;
+    margin-left: 105px;
+    filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.1));
+}
+
+.service h3 {
+    font-size: 1.8em;
+    margin-bottom: 10px;
+    color: #333;
+    font-weight: 500;
+}
+
+.service p {
+    font-size: 1.1em;
+    color: #666;
+    line-height: 1.6;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .services {
+        flex-direction: column;
+        align-items: center;
+    }
+}

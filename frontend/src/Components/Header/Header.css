@@ -1,0 +1,100 @@
+/* Header styles */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  padding: 30px 20px; /* Reduced padding to decrease the gap at the top */
+  box-sizing: border-box;
+  background-color: white; /* Light background */
+  opacity: 0; /* Initially hidden */
+  transform: translateY(-30px); /* Positioned above initially */
+  transition: opacity 1.2s ease, transform 1.2s ease; /* Slower transition */
+}
+
+/* When the header comes into view */
+.header.in-view {
+  opacity: 1;
+  transform: translateY(0); /* Smooth transition to normal position */
+}
+
+.header-content {
+  display: flex; /* Use flexbox for layout */
+  align-items: center; /* Vertically align items */
+  max-width: 1200px; /* Set a maximum width for the container */
+  margin: 0 auto; /* Center the container */
+  gap: 10px; /* Reduced gap between text and image */
+}
+
+.header-text {
+  flex: 1; /* Allow text to take up available space */
+  padding: 20px;
+}
+
+.header-title {
+  font-size: 60px;
+  color: #0a9797;
+  margin-bottom: 0.5rem;
+  font-weight: bold;
+}
+
+.header-description {
+  font-size: 30px;
+  color: black;
+  line-height: 1.6;
+  margin-bottom: 25px;
+  font-weight: 500;
+}
+
+.view-menu-button {
+  background-color: #0a9797;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.view-menu-button:hover {
+  background-color: tomato; /* Darker green on hover */
+}
+
+
+.header-image-container {
+  flex: 1; /* Allow image to take up available space */
+  display: flex;
+  justify-content: flex-end; /* Align image to the right */
+  padding: 20px; /* Reduced padding to reduce the gap at the top */
+  margin-top: 0; /* Remove any additional margin at the top */
+}
+
+.header-image {
+  max-width: 110%; /* Increased size of the image */
+  height: auto;
+  border-radius: 15px;
+  opacity: 0; /* Initially hidden */
+  transform: translateY(-30px); /* Initially moved up */
+  transition: opacity 1.2s ease, transform 1.2s ease; /* Smooth transition */
+}
+
+/* When the header image comes into view */
+.header-image.in-view {
+  opacity: 1;
+  transform: translateY(0); /* Smooth transition from top to bottom */
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .header-content {
+      flex-direction: column; /* Stack content vertically on smaller screens */
+      text-align: center; /* Center text */
+      gap: 10px; /* Reduced gap between the text and image */
+  }
+
+  .header-image-container {
+      justify-content: center; /* Center image */
+      margin-top: 20px; /* Reduced space above image */
+  }
+}
